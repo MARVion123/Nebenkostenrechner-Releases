@@ -20,7 +20,13 @@ Kostenlos nutzbar, privat und gewerblich (Freeware, siehe [LIZENZ.md](LIZENZ.md)
 
 ## Herunterladen
 
-Rechts unter **Releases** die neueste Version öffnen und die passende Datei laden:
+Direkt die neueste Version laden:
+
+- **Windows:** [Programm](https://github.com/MARVion123/Nebenkostenrechner-Releases/releases/latest/download/Nebenkostenrechner-windows-x64.zip) · [Demo](https://github.com/MARVion123/Nebenkostenrechner-Releases/releases/latest/download/Nebenkostenrechner-windows-x64-demo.zip)
+- **Mac (Apple-Chip):** [Programm](https://github.com/MARVion123/Nebenkostenrechner-Releases/releases/latest/download/Nebenkostenrechner-macos-arm64.zip) · [Demo](https://github.com/MARVion123/Nebenkostenrechner-Releases/releases/latest/download/Nebenkostenrechner-macos-arm64-demo.zip)
+- **Linux (64 Bit):** [Programm](https://github.com/MARVion123/Nebenkostenrechner-Releases/releases/latest/download/Nebenkostenrechner-linux-x64.tar.gz) · [Demo](https://github.com/MARVion123/Nebenkostenrechner-Releases/releases/latest/download/Nebenkostenrechner-linux-x64-demo.tar.gz)
+
+Oder rechts unter **Releases** eine Version öffnen; dort stehen die Dateien zusätzlich mit Versionsnummer:
 
 | Dein Rechner | **Programm** (für echte Abrechnungen, startet leer) | **Demo** (zum Ansehen, mit erfundenen Daten) |
 |---|---|---|
