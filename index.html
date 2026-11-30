@@ -28,7 +28,7 @@
   "image": "https://marvion123.github.io/Nebenkostenrechner-Releases/vorschau.png",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Windows, macOS, Linux",
-  "softwareVersion": "1.7",
+  "softwareVersion": "1.8.6",
   "inLanguage": "de",
   "downloadUrl": "https://github.com/MARVion123/Nebenkostenrechner-Releases/releases/latest",
   "isAccessibleForFree": true,
@@ -378,7 +378,7 @@
       </div>
       <p class="klein">Komplett kostenlos, privat und gewerblich. Keine Anmeldung, kein Abo, keine Werbung, keine Cloud. Zum Ausprobieren gibt es eine Demo mit erfundenen Gebäuden und Mietern.</p>
       <!-- Version: setzt tools/webseite.py beim Veröffentlichen, hier und unter „Herunterladen“ (docs/RELEASE.md) -->
-      <p class="aktuell">Aktuelle Version 1.7 vom <time datetime="2026-11-29">29. November 2026</time>. <a href="#lebt">Was neu ist</a></p>
+      <p class="aktuell">Aktuelle Version 1.8.6 vom <time datetime="2026-11-30">30. November 2026</time>. <a href="#lebt">Was neu ist</a></p>
     </div>
 
     <figure class="zaehler" aria-labelledby="zaehler-titel">
@@ -451,7 +451,8 @@
       <div>
         <h3>Weniger Diskussionen mit Mietern</h3>
         <p>Unter jeder Position steht, wie der Betrag zustande kommt. Wer nachrechnen will, kann es, und kommt auf
-          dieselbe Zahl. Tippfehler fallen auf, bevor die Abrechnung das Haus verlässt.</p>
+          dieselbe Zahl. Tippfehler fallen auf, bevor die Abrechnung das Haus verlässt. Und steigen die Kosten, zeigt
+          die Trendanalyse je Einheit, ob es an den Preisen liegt oder am Verbrauch.</p>
       </div>
       <div>
         <h3>Wirklich kostenlos</h3>
@@ -485,7 +486,10 @@
         <dt>Zähler und Zählerstände</dt>
         <dd>Gesamtzähler und Zähler je Einheit, auch ein gemeinsamer Zähler zweier Einheiten. Zähler, die nur Anteile
           bestimmen, etwa die Wärmemenge an einer Wärmepumpe, zählen ohne Maßeinheit. Für jeden Ablesetag zeigt das
-          Programm, welche Stände noch fehlen; ein getauschter Zähler wird mit Endstand und neuem Anfangsstand erfasst.</dd>
+          Programm, welche Stände noch fehlen; ein getauschter Zähler wird mit Endstand und neuem Anfangsstand erfasst.
+          Eine Ableseliste zum Ausdrucken nennt je Gebäude jeden Zähler mit seinem letzten Stand. Ist drei Monate lang
+          kein Stand eingetragen worden, fragt das Programm nach; Stände zwischendurch zeigen früh, wenn ein Zähler
+          ungewöhnlich viel zählt.</dd>
       </div>
       <div>
         <dt>Mieterwechsel und Leerstand</dt>
@@ -511,6 +515,14 @@
           Kosten: Nachzahlung oder Guthaben je Mieter. Die Abrechnung nennt Anschrift und Mietobjekt, ob Wohnung, Laden
           oder Kellerabteil.
           Ein Dashboard zeigt, wohin das Geld geht, bis hinunter zu einem einzelnen Zähler.</dd>
+      </div>
+      <div>
+        <dt>Trend über die Jahre</dt>
+        <dd>Für jede Einheit eine Trendanalyse über alle Abrechnungen: ob die Nebenkosten steigen oder sinken und ob es
+          vor allem an den Preisen oder am Verbrauch liegt, im Schnitt pro Jahr, als Linien und je Position mit Pfeil
+          und Grund. Gerechnet wird je Einheit, nicht je Mieter: Ein Mieterwechsel unterbricht den Trend nicht,
+          Leerstand gehört dazu und steht beim Jahr. Kürzere Zeiträume werden auf ein Jahr hochgerechnet, die laufende
+          Abrechnung zählt als vorläufig mit.</dd>
       </div>
       <div>
         <dt>Nachweis und Excel</dt>
@@ -541,6 +553,13 @@
           Jede Zeile führt eine Ebene tiefer, bis zum Rechenweg eines Mieters.</figcaption>
       </figure>
       <figure>
+        <a class="gross" href="entwicklung.webp">
+        <img src="entwicklung.webp" width="1200" height="727" loading="lazy"
+          alt="Trendanalyse der Wohnung EG links im Vorderhaus: „Die Kosten steigen vor allem wegen höherer Preise.“, die Veränderung im Schnitt pro Jahr, drei Linien für Kosten, Preise und Verbrauch von 2023 bis 2025 und je Position Pfeil, Prozent pro Jahr und Grund."></a>
+        <figcaption><strong>Trend.</strong> Steigen die Nebenkosten einer Einheit wegen der Preise oder wegen des
+          Verbrauchs? Im Schnitt pro Jahr, als Linien und je Position.</figcaption>
+      </figure>
+      <figure>
         <a class="gross" href="ergebnis.webp">
         <img src="ergebnis.webp" width="1200" height="727" loading="lazy"
           alt="Ergebnis einer laufenden Abrechnung: Liste „Was noch fehlt“ und darunter die Vorschau je Mieter mit rechenbaren Positionen und „fehlt noch“."></a>
@@ -552,6 +571,13 @@
         <img src="abrechnung.webp" width="1200" height="727" loading="lazy"
           alt="Erste Seite der Abrechnung einer Mieterin als PDF: Zeitraum, Wohnung und je Position Kosten gesamt, Anteil und Betrag mit dem Rechenweg darunter."></a>
         <figcaption><strong>Abrechnung.</strong> Je Mieter ein PDF mit allen Positionen, seinem Anteil und dem Rechenweg.</figcaption>
+      </figure>
+      <figure>
+        <a class="gross" href="ableseliste.webp">
+        <img src="ableseliste.webp" width="1200" height="727" loading="lazy"
+          alt="Ableseliste des Vorderhauses als PDF: je Stockwerk die Zähler mit letztem Stand und Datum, daneben leere Felder für den neuen Stand und eine Bemerkung."></a>
+        <figcaption><strong>Ableseliste.</strong> Je Gebäude ein Blatt mit jedem Zähler, seinem letzten Stand und Platz
+          für den neuen, Stockwerk für Stockwerk.</figcaption>
       </figure>
     </div>
   </div>
@@ -609,7 +635,8 @@
       <li>Ins Internet geht nur eine Frage: ob es eine neue Programmversion gibt.</li>
       <li>Auf Wunsch sichert das Programm beim Start und beim Schließen an einen zweiten Ort, etwa eine externe
         Festplatte; die letzten 30 Stände bleiben erhalten.</li>
-      <li>Eine tägliche Prüfung kann melden, wenn einer Abrechnung Zählerstände fehlen oder eine Frist näher rückt.</li>
+      <li>Eine tägliche Prüfung kann melden, wenn einer Abrechnung Zählerstände fehlen, eine Frist näher rückt oder
+        lange kein Zählerstand eingetragen wurde. Ein Klick auf einen Hinweis führt zu seiner Stelle im Programm.</li>
     </ul>
   </div>
 </section>
@@ -623,6 +650,11 @@
     </p>
     <ol class="verlauf">
       <!-- VERLAUF-ANFANG: erzeugt von tools/webseite.py aus den Zeilen „Webseite …“ in docs/RELEASE.md -->
+      <li>
+        <p class="version">Version 1.8.6 <time datetime="2026-11-30">30. November 2026</time></p>
+        <p>Neu ist eine Trendanalyse der Nebenkosten je Einheit: Steigen sie wegen der Preise oder wegen des Verbrauchs?
+          Dazu eine Ableseliste zum Ausdrucken und eine Nachfrage, wenn lange kein Zählerstand eingetragen wurde.</p>
+      </li>
       <li>
         <p class="version">Version 1.7 <time datetime="2026-11-29">29. November 2026</time></p>
         <p>Alle Abrechnungen in einem Rutsch drucken. Das Programm prüft, ob die Zähler einer Position zu ihr passen,
@@ -645,11 +677,6 @@
         <p>„So wird verteilt“ zeigt jede Position ohne Zähler bis zum einzelnen Mieter. Nach einem Update zeigt das
           Programm einmal, was neu ist.</p>
       </li>
-      <li>
-        <p class="version">Version 1.5 <time datetime="2026-11-26">26. November 2026</time></p>
-        <p>Tatsächlich gezahlte Vorauszahlungen lassen sich eintragen. Nach einem Auszug gibt es gleich eine vorläufige
-          Abrechnung.</p>
-      </li>
       <!-- VERLAUF-ENDE -->
     </ol>
     <p class="klein"><a href="https://github.com/MARVion123/Nebenkostenrechner-Releases/releases">Alle Versionen mit
@@ -663,8 +690,8 @@
       </p>
       <ul class="liste">
         <li><strong>Ablesen am Handy:</strong> Zählerstände im eigenen WLAN direkt am Zähler eintragen.</li>
-        <li><strong>Frühwarnung bei hohem Verbrauch:</strong> Zwischenstände eintragen und früh sehen, ob eine
-          Nachzahlung droht.</li>
+        <li><strong>Frühwarnung vor einer Nachzahlung:</strong> aus den Zwischenständen hochrechnen, ob die
+          Vorauszahlungen bis zum Jahresende reichen.</li>
         <li><strong>Vorjahr übernehmen mit Bestätigung:</strong> die neue Abrechnung aus der alten, jeder Betrag einmal
           bestätigt, damit kein alter Wert unbemerkt stehen bleibt.</li>
       </ul>
@@ -705,6 +732,13 @@
           eingerichtet ist, erinnert es dich daran.</p>
       </details>
       <details>
+        <summary>Sehe ich, warum die Nebenkosten steigen?</summary>
+        <p>Ja. Unten im Dashboard steht für jede Einheit eine Trendanalyse über alle Abrechnungen: ein Satz wie „Die
+          Kosten steigen vor allem wegen höherer Preise.“, die Veränderung im Schnitt pro Jahr und je Position, ob der
+          Preis, der Verbrauch oder beides sie verändert hat. Neue Angaben braucht es dafür nicht; je mehr Jahre im
+          Programm stehen, desto mehr zeigt der Trend.</p>
+      </details>
+      <details>
         <summary>Geht das auch mit mehreren Häusern?</summary>
         <p>Ja. Du legst beliebig viele Gebäude auf einem oder mehreren Grundstücken an, mit Stockwerken, Einheiten
           wie Wohnung, Laden oder Büro und Nebenräumen. Kosten können ein einzelnes Gebäude oder mehrere betreffen.</p>
@@ -727,7 +761,7 @@
 <section class="abschnitt hell" id="herunterladen" aria-labelledby="herunterladen-titel">
   <div class="wrap">
     <h2 id="herunterladen-titel">Herunterladen und installieren</h2>
-    <p class="aktuell">Aktuelle Version 1.7 vom <time datetime="2026-11-29">29. November 2026</time></p>
+    <p class="aktuell">Aktuelle Version 1.8.6 vom <time datetime="2026-11-30">30. November 2026</time></p>
     <p class="einleitung">
       Wähle dein System. Jeder Knopf lädt direkt die neueste Version. Programm und Demo können nebeneinander
       installiert sein; sie berühren sich nicht.

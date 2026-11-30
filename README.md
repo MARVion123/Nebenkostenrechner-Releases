@@ -3,10 +3,11 @@
 Ein kostenloses Programm für Vermieter, die ihre Nebenkostenabrechnung selbst machen. Es kann:
 
 - Gebäude mit Stockwerken, Einheiten und Nebenräumen wie Kellerabteilen anlegen;
-- Zähler und Zählerstände erfassen;
+- Zähler und Zählerstände erfassen, mit einer Ableseliste zum Ausdrucken;
 - Kosten verteilen: nach Verbrauch, nach Fläche oder zu gleichen Teilen;
 - Müll nach Tonnen abrechnen;
 - Mieterwechsel und Leerstand tagesgenau berücksichtigen;
+- für jede Einheit den Trend der Nebenkosten zeigen: steigen sie wegen der Preise oder wegen des Verbrauchs;
 - jede Abrechnung auf einem zweiten, unabhängigen Weg nachrechnen;
 - vor jedem PDF die Eingaben auf wahrscheinliche Tippfehler prüfen, etwa einen Zählerstand mit verrutschtem Komma.
 
