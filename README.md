@@ -15,7 +15,7 @@ Am Ende gibt es je Mieter eine Abrechnung als PDF. Dazu kommen eine Gesamtaufste
 Rechenschritt bis zum Zählerstand und ohne Mieternamen, und Tabellen für Excel. Alle Daten bleiben auf dem eigenen
 Rechner.
 
-Mehr dazu, mit Bildern: https://marvion123.github.io/Nebenkostenrechner-Releases/
+Mehr dazu, mit Bildern: https://nebenkostenrechner.com/
 
 Kostenlos nutzbar, privat und gewerblich (Freeware, siehe [LIZENZ.md](LIZENZ.md)). Der Quellcode ist nicht öffentlich.
 
