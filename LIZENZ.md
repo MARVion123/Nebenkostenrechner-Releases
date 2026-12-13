@@ -13,11 +13,14 @@ Geräten. Dazu gehören das Installieren, das Ausführen und das Anlegen von Sic
 ## 2. Bezug und Weitergabe
 
 Das Programm gibt es ausschließlich auf der offiziellen Download-Seite:
-https://github.com/MARVion123/Nebenkostenrechner-Releases
+https://nebenkostenrechner.com/herunterladen
 
 Wer das Programm empfehlen möchte, gibt diesen Link weiter. Kopien des Programms dürfen nicht an andere
 weitergegeben, zum Download angeboten oder auf andere Weise verbreitet werden, auch nicht unentgeltlich. Innerhalb
 eines Haushalts oder eines Unternehmens darf das Programm auf alle eigenen Geräte kopiert werden.
+
+Die Programmdateien liegen im Repository bei GitHub; auch der Bezug von dort ist offiziell:
+https://github.com/MARVion123/Nebenkostenrechner-Releases
 
 ## 3. Nicht erlaubt
 
